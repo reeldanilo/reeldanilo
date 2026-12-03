@@ -2,7 +2,7 @@
 <h1 align="center">Hey there! I'm Danilo 👋</h1>
 
 <p align="center">
-  <b>IT Support Technician | Computer Science Student
+  <b>IT Technician | Computer Science Student
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 Studying **Computer Science & Software Engineering**
-- 💼 Currently working as an **IT Support Technician**.
+- 💼 Currently working as an **IT Technician**.
 - 🖥️ Interested in **Systems Administration, Networking, and IT Infrastructure**.
 - 💻 Background in software development with experience in multiple programming languages.
 - 🌎 Based in Montréal, Canada.
